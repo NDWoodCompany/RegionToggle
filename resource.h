@@ -1,0 +1,8 @@
+#ifndef REGION_TOGGLE_RESOURCE_H
+#define REGION_TOGGLE_RESOURCE_H
+
+#define IDI_APP 101
+#define IDR_US_GIF 201
+#define IDR_VN_GIF 202
+
+#endif
